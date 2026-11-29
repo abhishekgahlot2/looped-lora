@@ -1,0 +1,25 @@
+{
+ "experiment": "qwen3.5-9b",
+ "arm": "twin8_bs256",
+ "seed": 6,
+ "checkpoint": {
+  "arm": "twin8",
+  "checkpoint_sha256": "337367519dbb50b1eab55263756ac5d773c08185042a11c10cef5a60c483d68a"
+ },
+ "batch": 256,
+ "twin_in_loop_receipt": {
+  "key": "32839d29297ef1c05bfaf84a",
+  "update2_dir": "bank30s-7c3989"
+ },
+ "record_sha256": {
+  "test_p1": "4f7308b00e51f8e3626a62c8414d27333e435dfc7fe25c598f07ac4399c04aa2"
+ },
+ "test": {
+  "1": {
+   "n": 4690,
+   "correct": 2360,
+   "invalid": 1,
+   "truncated": 0
+  }
+ }
+}

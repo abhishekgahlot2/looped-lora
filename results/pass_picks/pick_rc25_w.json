@@ -1,0 +1,28 @@
+{
+ "key": "rc25_w",
+ "k": 3,
+ "dev_acc_pooled": {
+  "1": 0.37333333333333335,
+  "2": 0.43566666666666665,
+  "3": 0.44266666666666665,
+  "4": 0.434
+ },
+ "keys": [
+  "5414b83ab7ca5431a2ab24da",
+  "3732780fc137c44bbdb1fa98",
+  "c19641d12190e310e72e2253",
+  "4a451e6a40c70185c779d93c",
+  "977b1d7df76381480d7faec6",
+  "098c40e6e7f403728fc99d02"
+ ],
+ "manifest_sha256": "e73a3a2bbbca166f21875946dc4074b9d73b7fde0d8c18806cff205158d85bab",
+ "scorer_sha": "2d888c0c6d2a",
+ "files": {
+  "/results/math/rc17/5414b83ab7ca5431a2ab24da/COMPLETE.json": "3f961b262d470a1709bd2e543b03f67e3cb67c9a797e7762ec610a85964c7f82",
+  "/results/math/rc17/3732780fc137c44bbdb1fa98/COMPLETE.json": "dabe16fcc5234b6ada82f97fbdf512861918c4f4285c321cc4ff3958f676ebfd",
+  "/results/math/rc17/c19641d12190e310e72e2253/COMPLETE.json": "0474839e3efab36bb2ed76fabddcb907f83c3dfa5e61af8ead66ed07f7db2927",
+  "/results/math/rc17/4a451e6a40c70185c779d93c/COMPLETE.json": "f2d01d346e982e7dc96e2c25c0e3046aae8c3cc6902925d1c40fe2f5ce253b27",
+  "/results/math/rc17/977b1d7df76381480d7faec6/COMPLETE.json": "2eb684465162932dc979a959885f4becb82d835e5763f1f93b8332adf109bebc",
+  "/results/math/rc17/098c40e6e7f403728fc99d02/COMPLETE.json": "4c4f050b33f1e7812744babbc2ca91d585bcb30053615fb85d6f5de858ebb057"
+ }
+}

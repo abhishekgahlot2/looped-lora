@@ -1,0 +1,67 @@
+{
+ "experiment": "qwen3.5-9b",
+ "arm": "twin8_as_loop",
+ "seed": 10,
+ "checkpoint": {
+  "arm": "twin8",
+  "checkpoint_sha256": "b5d92f3a76bb6984d78bd6ff3b063bb439aa66cb7d38578ed1a03b27941bdb61"
+ },
+ "layout": {
+  "arm": "loop8",
+  "kind": "loop",
+  "site": 9,
+  "block": 8,
+  "rank": 8
+ },
+ "twin_in_loop_receipt": {
+  "key": "d3be3a0dfcf65477ae3b482f",
+  "tag": "rc21",
+  "name": "W",
+  "seed": 10,
+  "bs": 512,
+  "bank_acc": {
+   "1": 0.4889,
+   "2": 0.4684,
+   "3": 0.4104,
+   "4": 0.3627
+  },
+  "p1_same": {
+   "replies_vs_update2_p1": 4690,
+   "of": 4690,
+   "chunks": "exact on each chunk's batch path (Update 2 result)"
+  },
+  "update2_dir": "bank30s-b2775c"
+ },
+ "record_sha256": {
+  "test_p1": "34d96396ce7bdf07bfc2f60395f5e188553a5a316dfabc49866c625c0f2b8037",
+  "test_p2": "beb07803ade2daa97171004543696169120901f8677bb54471da60f7dc134205",
+  "test_p3": "e555982405f501011e286d4aaa81560d87d01f62ee12f12211fecc4bce714937",
+  "test_p4": "4c3e004bed1e550acc95aac6c47cef535a44c73f956e916cddd42fe870a67bab"
+ },
+ "test": {
+  "1": {
+   "n": 4690,
+   "correct": 2293,
+   "invalid": 1,
+   "truncated": 0
+  },
+  "2": {
+   "n": 4690,
+   "correct": 2197,
+   "invalid": 0,
+   "truncated": 0
+  },
+  "3": {
+   "n": 4690,
+   "correct": 1925,
+   "invalid": 0,
+   "truncated": 0
+  },
+  "4": {
+   "n": 4690,
+   "correct": 1701,
+   "invalid": 0,
+   "truncated": 0
+  }
+ }
+}

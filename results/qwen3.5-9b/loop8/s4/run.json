@@ -1,0 +1,151 @@
+{
+ "experiment": "qwen3.5-9b",
+ "arm": "loop8",
+ "seed": 4,
+ "spec": {
+  "kind": "loop",
+  "site": 9,
+  "block": 8,
+  "rank": 8,
+  "gate": null,
+  "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "lr": 0.0001,
+  "steps": 1465,
+  "expected_trainable": 3670016
+ },
+ "trained": {
+  "trainable": 3670016,
+  "examples": 51525,
+  "steps": 1465,
+  "input_tokens": 4303913,
+  "supervised_tokens": 191223,
+  "order_sha": "6c1213417624d6cc",
+  "checkpoint_sha256": "2f1fdfbaf067287af67d1a6d1de39cd351dcb8c0e75038133661cc1319a9a35e"
+ },
+ "source": {
+  "arm": "R8",
+  "key": "66236d56da62543d4ce2c376",
+  "code": {
+   "loop_arms.py": "fbc99b22830d",
+   "loop_train.py": "443f752fda76",
+   "math_depth.py": "64170a49f10f",
+   "knockout.py": "58d9148f93d0",
+   "small_loop.py": "abd2781bf250",
+   "scalar_answer.py": "2d888c0c6d2a"
+  }
+ },
+ "dev": {
+  "1": {
+   "n": 1000,
+   "correct": 335
+  },
+  "2": {
+   "n": 1000,
+   "correct": 424
+  },
+  "3": {
+   "n": 1000,
+   "correct": 453
+  },
+  "4": {
+   "n": 1000,
+   "correct": 453
+  }
+ },
+ "test": {
+  "1": {
+   "n": 4690,
+   "correct": 1943,
+   "invalid": 1,
+   "truncated": 0
+  },
+  "2": {
+   "n": 4690,
+   "correct": 2349,
+   "invalid": 1,
+   "truncated": 0
+  },
+  "3": {
+   "n": 4690,
+   "correct": 2447,
+   "invalid": 1,
+   "truncated": 0
+  },
+  "4": {
+   "n": 4690,
+   "correct": 2450,
+   "invalid": 1,
+   "truncated": 0
+  }
+ },
+ "math500_scalar": {
+  "3": {
+   "n": 371,
+   "correct": 115,
+   "invalid": 3,
+   "truncated": 2
+  },
+  "4": {
+   "n": 371,
+   "correct": 111,
+   "invalid": 3,
+   "truncated": 2
+  }
+ },
+ "aime2526": {
+  "3": {
+   "n": 60,
+   "correct": 0,
+   "invalid": 0,
+   "truncated": 0
+  },
+  "4": {
+   "n": 60,
+   "correct": 0,
+   "invalid": 0,
+   "truncated": 0
+  }
+ },
+ "gpqa_diamond": {
+  "3": {
+   "n": 198,
+   "correct": 92,
+   "invalid": 0,
+   "truncated": 0
+  },
+  "4": {
+   "n": 198,
+   "correct": 90,
+   "invalid": 0,
+   "truncated": 0
+  }
+ },
+ "mmlupro": {
+  "3": {
+   "n": 12032,
+   "correct": 6864,
+   "invalid": 0,
+   "truncated": 0
+  },
+  "4": {
+   "n": 12032,
+   "correct": 6743,
+   "invalid": 0,
+   "truncated": 0
+  }
+ },
+ "gsm8k_platinum": {
+  "3": {
+   "n": 1209,
+   "correct": 519,
+   "invalid": 0,
+   "truncated": 0
+  },
+  "4": {
+   "n": 1209,
+   "correct": 527,
+   "invalid": 0,
+   "truncated": 0
+  }
+ }
+}

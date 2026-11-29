@@ -1,0 +1,67 @@
+{
+ "experiment": "granite-4.2-8b",
+ "arm": "twin10_as_loop",
+ "seed": 1,
+ "checkpoint": {
+  "arm": "twin10",
+  "checkpoint_sha256": "7f3490b4fecaa20bc590712d079f2d8b9bdd043e90e717fb37313824a29efebe"
+ },
+ "layout": {
+  "arm": "loop10",
+  "kind": "loop",
+  "site": 12,
+  "block": 10,
+  "rank": 8
+ },
+ "twin_in_loop_receipt": {
+  "key": "2c988ad9d653b2b1686c068a",
+  "tag": "rc26",
+  "name": "GW",
+  "seed": 1,
+  "bs": 128,
+  "bank_acc": {
+   "1": 0.3838,
+   "2": 0.365,
+   "3": 0.3448,
+   "4": 0.3324
+  },
+  "p1_same": {
+   "replies": 4690,
+   "correct": 4690,
+   "of": 4690,
+   "twin_acc": 0.3838
+  }
+ },
+ "record_sha256": {
+  "test_p1": "076972945a3901f2a0e32ceef313dda15dab9bfe678fcc0c1d2957d1cba108d7",
+  "test_p2": "daf7f317305d5ddd277a77cb62931101b6a63d46c0f54246a7a473ea48101dd1",
+  "test_p3": "0a9e20ce24321df39b7862c49dd20cd39201f65f35160e2901989f5324817b0e",
+  "test_p4": "d0fedf7ae26d3f0715bc7c21911e6136f8c927545a052085371993f803ba24e2"
+ },
+ "test": {
+  "1": {
+   "n": 4690,
+   "correct": 1800,
+   "invalid": 1,
+   "truncated": 0
+  },
+  "2": {
+   "n": 4690,
+   "correct": 1712,
+   "invalid": 1,
+   "truncated": 0
+  },
+  "3": {
+   "n": 4690,
+   "correct": 1617,
+   "invalid": 3,
+   "truncated": 0
+  },
+  "4": {
+   "n": 4690,
+   "correct": 1559,
+   "invalid": 5,
+   "truncated": 0
+  }
+ }
+}

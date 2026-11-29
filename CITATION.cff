@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper."
+title: "looped-lora: code and per-item results for 'Looping Pretrained Transformers with LoRA Does Not Help Hard Reasoning'"
+type: software
+license: Apache-2.0
+version: 1.0.0
+authors:
+  - family-names: Gahlot
+    given-names: Abhishek
+    affiliation: LoopAI
+preferred-citation:
+  type: article
+  title: "Looping Pretrained Transformers with LoRA Does Not Help Hard Reasoning"
+  authors:
+    - family-names: Gahlot
+      given-names: Abhishek
+      affiliation: LoopAI
+  year: 2026
+  doi: 10.5281/zenodo.24660823
+  publisher:
+    name: Zenodo

@@ -1,0 +1,59 @@
+{
+ "experiment": "qwen3.5-9b-competition",
+ "arm": "twin8",
+ "seed": 1,
+ "spec": {
+  "kind": "twin",
+  "site": 9,
+  "block": 8,
+  "rank": 8,
+  "gate": null,
+  "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "lr": 0.0001,
+  "steps": 1465,
+  "expected_trainable": 3670016
+ },
+ "trained": {
+  "trainable": 3670016,
+  "examples": 92002,
+  "steps": 1465,
+  "input_tokens": 9363992,
+  "supervised_tokens": 407000,
+  "order_sha": "575de3f436374be4",
+  "checkpoint_sha256": "038b4293d3b803e9e791f4f69ddc38100089c2d36eb7fbe8710c006a88ab3ad1"
+ },
+ "source": {
+  "arm": "W",
+  "key": "57bd9dbb652d8f52bd1f7a7f",
+  "code": {
+   "loop_arms.py": "5eaa6a7fe1ec",
+   "loop_train.py": "d256160df3f0",
+   "math_depth.py": "c959f80caed2",
+   "knockout.py": "278e64e78e26",
+   "small_loop.py": "49b72cf02e83",
+   "scalar_answer.py": "2d888c0c6d2a"
+  }
+ },
+ "dev": {
+  "1": {
+   "n": 1000,
+   "correct": 241
+  }
+ },
+ "test": {
+  "1": {
+   "n": 2269,
+   "correct": 446,
+   "invalid": 1,
+   "truncated": 1
+  }
+ },
+ "math500_scalar": {
+  "1": {
+   "n": 371,
+   "correct": 130,
+   "invalid": 2,
+   "truncated": 1
+  }
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "key": "rc22_4",
+ "k": 4,
+ "dev_acc_pooled": {
+  "1": 0.30183333333333334,
+  "2": 0.36783333333333335,
+  "3": 0.3935,
+  "4": 0.3968333333333333
+ },
+ "keys": [
+  "98c202bb58483ab9db66dcba",
+  "752723737675105ce25a6bbc",
+  "cd41b4e8842883dcdc713173",
+  "d71637a99cd37a6fa340d878",
+  "66ffcf0cfeaaf3265941b349",
+  "00f37ac7ca92bbe6b01c0858",
+  "7e133b03cef37fba7fea1759",
+  "5f36a784c47308070378c2bc",
+  "6127495781b56164683b7413",
+  "48804a9d72e9a54c7364982b",
+  "607f197e1db06a8513208ca3",
+  "fdecf1befc19676bd97543d3",
+  "9dd2d7d4634a2b1b1f81d9a1",
+  "77e3d11ecaf5c2f579f3171a",
+  "10686c3c37821e6fcc3a00bb"
+ ],
+ "manifest_sha256": "e73a3a2bbbca166f21875946dc4074b9d73b7fde0d8c18806cff205158d85bab",
+ "scorer_sha": "2d888c0c6d2a",
+ "files": {
+  "/results/math/rc17/98c202bb58483ab9db66dcba/COMPLETE.json": "3e374216d3b05843bf7b485566b6e0e2f02aa75bd03c3139aee535555e87f593",
+  "/results/math/rc17/752723737675105ce25a6bbc/COMPLETE.json": "655697946020a5365310531d81059b8bb59f30440ae2145a2da0fa1440ec5a52",
+  "/results/math/rc17/cd41b4e8842883dcdc713173/COMPLETE.json": "041aa2c61ad8fcf11b2ec9d5cb2389ff8313176a11d9bb51b50ba6db70c9280f",
+  "/results/math/rc17/d71637a99cd37a6fa340d878/COMPLETE.json": "fba15f5d66b9c1f59631550b56ccae2ff2ad469686850e71ab5d440cf2618a5f",
+  "/results/math/rc17/66ffcf0cfeaaf3265941b349/COMPLETE.json": "c9acb34bd49b7ac5e66bfadb5be55b61ace4479dcd58a59a65c416b003ca75d3",
+  "/results/math/rc17/00f37ac7ca92bbe6b01c0858/COMPLETE.json": "98c21924520732058bef6f039ca3bf3562462ab622d9b47b21e30958e358204e",
+  "/results/math/rc17/7e133b03cef37fba7fea1759/COMPLETE.json": "e185fbff1fb65b6001e0d644565a4755ee9362513a48bf72489b6a3ec5d1ee23",
+  "/results/math/rc17/5f36a784c47308070378c2bc/COMPLETE.json": "827ab1a4deba175ae15c1d001b7b6f564cb69bde1b25d8cd4a9d8d72b374227c",
+  "/results/math/rc17/6127495781b56164683b7413/COMPLETE.json": "6616b5670f3bba6174756604b4129f0a58c941a683bcf9f064ff10295cb3821b",
+  "/results/math/rc17/48804a9d72e9a54c7364982b/COMPLETE.json": "a665df3d0c9eac99017f39f83b74a4cbaf1807c9c4e6ba44ee635412ed789caa",
+  "/results/math/rc17/607f197e1db06a8513208ca3/COMPLETE.json": "ccdd6987dfac6b7f56d08999ce2b951b49e59322a231cbc6bb398f7cac0344bb",
+  "/results/math/rc17/fdecf1befc19676bd97543d3/COMPLETE.json": "5b47930687e45bb8ea6f70e03f12d07f105f80f05fcdb0dce196d0fbd81b18b8",
+  "/results/math/rc17/9dd2d7d4634a2b1b1f81d9a1/COMPLETE.json": "812d81524ab540bd4d06b611c04ce26b1f28eb03d68683c4c524ffcbe428fcf2",
+  "/results/math/rc17/77e3d11ecaf5c2f579f3171a/COMPLETE.json": "f673eeb8537cb3737628bd1558b3044c7c7392bb15c59e1adabedecffe749300",
+  "/results/math/rc17/10686c3c37821e6fcc3a00bb/COMPLETE.json": "57fb4b41291c8dc1c775b50f59d523aa86f28025795fca79191963b30470df35"
+ }
+}

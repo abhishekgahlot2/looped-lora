@@ -1,0 +1,51 @@
+{
+ "experiment": "qwen3.5-4b",
+ "arm": "all_layer_r8",
+ "seed": 2,
+ "spec": {
+  "kind": "twin",
+  "site": 0,
+  "block": 32,
+  "rank": 8,
+  "gate": null,
+  "model_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "lr": 0.0001,
+  "steps": 1465,
+  "expected_trainable": 10747904
+ },
+ "trained": {
+  "trainable": 10747904,
+  "examples": 51525,
+  "steps": 1465,
+  "input_tokens": 4303913,
+  "supervised_tokens": 191223,
+  "order_sha": "6ace1082a024d36e",
+  "checkpoint_sha256": "dfe2a874d3b6e4d5e8a0b539037f3d8687ca9dea4a24e458f0cc267d8c62b88c"
+ },
+ "source": {
+  "arm": "WA8",
+  "key": "3732780fc137c44bbdb1fa98",
+  "code": {
+   "loop_arms.py": "128044bc69c5",
+   "loop_train.py": "4e7557590ea9",
+   "math_depth.py": "92db538adc77",
+   "knockout.py": "58d9148f93d0",
+   "small_loop.py": "abd2781bf250",
+   "scalar_answer.py": "2d888c0c6d2a"
+  }
+ },
+ "dev": {
+  "1": {
+   "n": 1000,
+   "correct": 445
+  }
+ },
+ "test": {
+  "1": {
+   "n": 4690,
+   "correct": 2159,
+   "invalid": 0,
+   "truncated": 0
+  }
+ }
+}

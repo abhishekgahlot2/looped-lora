@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "looped-lora"
+version = "1.0.0"
+description = "Code and per-item results for 'Looping Pretrained Transformers with LoRA Does Not Help Hard Reasoning'"
+readme = "README.md"
+license = "Apache-2.0"
+authors = [{ name = "Abhishek Gahlot" }]
+requires-python = ">=3.12"
+# The versions every reported run used (CUDA 12.9 wheels for torch: --index-url https://download.pytorch.org/whl/cu129).
+# accelerate, huggingface_hub, safetensors, numpy and datasets were unpinned in the original environment.
+dependencies = [
+    "torch==2.13.0",
+    "transformers==5.17.0",
+    "flash-linear-attention==0.5.2",
+    "triton==3.7.1",
+    "tokenizers==0.23.3",
+    "jinja2==3.1.6",
+    "accelerate",
+    "numpy",
+    "safetensors",
+    "huggingface_hub",
+    "datasets",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]
+
+[tool.ruff]
+line-length = 140
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B", "UP", "SIM", "I"]
+# B905: zip() keeps the original code's semantics (no strict=); B019: analyze.py caches on a process-lived Results object.
+ignore = ["B905", "B019"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["looped_lora", "conftest"]

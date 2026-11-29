@@ -1,0 +1,22 @@
+{
+ "key": "rc23_c",
+ "k": 4,
+ "dev_acc_pooled": {
+  "1": 0.30233333333333334,
+  "2": 0.35433333333333333,
+  "3": 0.3873333333333333,
+  "4": 0.403
+ },
+ "keys": [
+  "9ea9943807157923c6efa5d2",
+  "2f59ebebb275f53f5edf7fbc",
+  "3c935349bbfd5c4ffbb3f7d4"
+ ],
+ "manifest_sha256": "e73a3a2bbbca166f21875946dc4074b9d73b7fde0d8c18806cff205158d85bab",
+ "scorer_sha": "2d888c0c6d2a",
+ "files": {
+  "/results/math/rc17/9ea9943807157923c6efa5d2/COMPLETE.json": "5ca10cd5b6a444ecc44a5720e3b7d813c2f879e9fbdb49ba27c890fc9aa93aae",
+  "/results/math/rc17/2f59ebebb275f53f5edf7fbc/COMPLETE.json": "2106c49a304c5e951b5e90f959226986ddb771e4dc70002f5b962c0f5305c4c6",
+  "/results/math/rc17/3c935349bbfd5c4ffbb3f7d4/COMPLETE.json": "f7f87f85b3fb20c1a3936bf4a9f6b2f182df5a0e200c3849b04f9d2159583ef4"
+ }
+}

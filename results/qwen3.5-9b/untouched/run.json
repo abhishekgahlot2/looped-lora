@@ -1,0 +1,55 @@
+{
+ "experiment": "qwen3.5-9b",
+ "arm": "untouched",
+ "batch": 64,
+ "dev": {
+  "1": {
+   "acc": 0.182
+  }
+ },
+ "test": {
+  "1": {
+   "acc": 0.1855
+  }
+ },
+ "math500_scalar": {
+  "1": {
+   "n": 371,
+   "correct": 62,
+   "invalid": 2,
+   "truncated": 2
+  }
+ },
+ "aime2526": {
+  "1": {
+   "n": 60,
+   "correct": 0,
+   "invalid": 5,
+   "truncated": 5
+  }
+ },
+ "gpqa_diamond": {
+  "1": {
+   "n": 198,
+   "correct": 92,
+   "invalid": 0,
+   "truncated": 0
+  }
+ },
+ "mmlupro": {
+  "1": {
+   "n": 12032,
+   "correct": 6203,
+   "invalid": 2,
+   "truncated": 0
+  }
+ },
+ "gsm8k_platinum": {
+  "1": {
+   "n": 1209,
+   "correct": 241,
+   "invalid": 1,
+   "truncated": 0
+  }
+ }
+}

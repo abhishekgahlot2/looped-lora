@@ -1,0 +1,70 @@
+{
+  "name": "qwen3.5-9b-harp",
+  "model_id": "Qwen/Qwen3.5-9B",
+  "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "shapes": {
+    "num_hidden_layers": 32,
+    "hidden_size": 4096,
+    "intermediate_size": 12288,
+    "num_attention_heads": 16,
+    "num_key_value_heads": 4,
+    "head_dim": 256,
+    "linear_num_key_heads": 16,
+    "linear_num_value_heads": 32,
+    "linear_key_head_dim": 128,
+    "linear_value_head_dim": 128,
+    "full_attention_interval": 4
+  },
+  "data": {
+    "train": "18b69e02c4512b233bbd06b112519dac4871c9085465bd57433129a004628d44",
+    "dev": "e4147bb2f538d7a33757f8f5c2e3daee9fc5e79364724b778140a528180f2472",
+    "test": "f6a523034f4aaeee9b5f60929c3a80dac94a0f14c466b9ddb994daf28cd2bb3b"
+  },
+  "steps": 1465,
+  "lr": 0.0001,
+  "ramp": 0.3,
+  "max_tokens": 2048,
+  "max_rows": 64,
+  "untouched_batch": 128,
+  "arms": {
+    "twin4": {
+      "kind": "twin",
+      "site": 11,
+      "block": 4,
+      "rank": 16,
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "expected_trainable": 3670016
+    },
+    "twin8": {
+      "kind": "twin",
+      "site": 9,
+      "block": 8,
+      "rank": 8,
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "expected_trainable": 3670016
+    },
+    "loop4": {
+      "kind": "loop",
+      "site": 11,
+      "block": 4,
+      "rank": 16,
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "expected_trainable": 3670016,
+      "passes": 3
+    }
+  },
+  "benchmark": {},
+  "benchmark_batch": 128
+}

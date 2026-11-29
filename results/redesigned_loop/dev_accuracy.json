@@ -1,0 +1,45 @@
+{
+ "note": "development accuracy (%), 1,000 problems, seeds 4-11; loop and all-layer values come from separate training runs of each arm",
+ "all_layer_1x_lr2e-4": [
+  50.0,
+  49.7,
+  48.9,
+  48.4,
+  49.4,
+  48.7,
+  49.1,
+  49.1
+ ],
+ "all_layer_2x_lr2e-4": [
+  55.0,
+  55.6,
+  54.5,
+  56.5,
+  53.7,
+  55.2,
+  55.4,
+  55.4
+ ],
+ "all_layer_3x_lr2e-4": [
+  60.0,
+  59.1,
+  58.1,
+  57.5,
+  58.5,
+  56.4,
+  55.9,
+  58.3
+ ],
+ "all_layer_1x_lr3e-4": [
+  50.5,
+  50.7,
+  50.3,
+  50.9,
+  51.4,
+  49.6,
+  50.8,
+  50.6
+ ],
+ "loop_main_test_mean": 51.74,
+ "loop_longer_training_mean": 59.81
+}

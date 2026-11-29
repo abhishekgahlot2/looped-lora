@@ -1,0 +1,128 @@
+{
+ "experiment": "qwen3.5-9b",
+ "arm": "twin8_as_loop",
+ "seed": 11,
+ "checkpoint": {
+  "arm": "twin8",
+  "checkpoint_sha256": "3da63b9c7c217ca6d502255912372b258ed5a25bb50e6a20257529f2b79dd07d"
+ },
+ "layout": {
+  "arm": "loop8",
+  "kind": "loop",
+  "site": 9,
+  "block": 8,
+  "rank": 8
+ },
+ "twin_in_loop_receipt": {
+  "key": "5115d00edf4793e5895c6804",
+  "tag": "rc21",
+  "name": "W",
+  "seed": 11,
+  "bs": 512,
+  "bank_acc": {
+   "1": 0.4955,
+   "2": 0.4616,
+   "3": 0.3977,
+   "4": 0.3412
+  },
+  "p1_same": {
+   "chunkwise_best": 4690,
+   "of": 4690,
+   "chunks": [
+    {
+     "start": 0,
+     "n": 512,
+     "vs512": 481,
+     "vs256": 512
+    },
+    {
+     "start": 512,
+     "n": 512,
+     "vs512": 477,
+     "vs256": 512
+    },
+    {
+     "start": 1024,
+     "n": 512,
+     "vs512": 492,
+     "vs256": 512
+    },
+    {
+     "start": 1536,
+     "n": 512,
+     "vs512": 494,
+     "vs256": 512
+    },
+    {
+     "start": 2048,
+     "n": 512,
+     "vs512": 479,
+     "vs256": 512
+    },
+    {
+     "start": 2560,
+     "n": 512,
+     "vs512": 492,
+     "vs256": 512
+    },
+    {
+     "start": 3072,
+     "n": 512,
+     "vs512": 486,
+     "vs256": 512
+    },
+    {
+     "start": 3584,
+     "n": 512,
+     "vs512": 512,
+     "vs256": 494
+    },
+    {
+     "start": 4096,
+     "n": 512,
+     "vs512": 490,
+     "vs256": 512
+    },
+    {
+     "start": 4608,
+     "n": 82,
+     "vs512": 82,
+     "vs256": 82
+    }
+   ]
+  },
+  "update2_dir": "bank30s-689b7d"
+ },
+ "record_sha256": {
+  "test_p1": "c9d8070eaebf02160ddfa613a9de6443f5f889db7915b560fac55dde450eb772",
+  "test_p2": "8a50647d05235f2efde71a91ec7375b8f998ff9f4186e9aa38d5701882b92c48",
+  "test_p3": "fa4853136caeb0d07ac674c08ce88bb3f6204059058ba26d06fff471ee91676e",
+  "test_p4": "bbdf761560e0991ef2c04669447e16cb25321566e7ab2471938e982b8e3d95f8"
+ },
+ "test": {
+  "1": {
+   "n": 4690,
+   "correct": 2324,
+   "invalid": 0,
+   "truncated": 0
+  },
+  "2": {
+   "n": 4690,
+   "correct": 2165,
+   "invalid": 0,
+   "truncated": 0
+  },
+  "3": {
+   "n": 4690,
+   "correct": 1865,
+   "invalid": 0,
+   "truncated": 0
+  },
+  "4": {
+   "n": 4690,
+   "correct": 1600,
+   "invalid": 0,
+   "truncated": 0
+  }
+ }
+}

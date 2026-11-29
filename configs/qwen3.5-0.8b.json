@@ -1,0 +1,130 @@
+{
+  "name": "qwen3.5-0.8b",
+  "model_id": "Qwen/Qwen3.5-0.8B",
+  "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+  "shapes": {
+    "num_hidden_layers": 24,
+    "hidden_size": 1024,
+    "intermediate_size": 3584,
+    "num_attention_heads": 8,
+    "num_key_value_heads": 2,
+    "head_dim": 256,
+    "linear_num_key_heads": 16,
+    "linear_num_value_heads": 16,
+    "linear_key_head_dim": 128,
+    "linear_value_head_dim": 128,
+    "full_attention_interval": 4
+  },
+  "data": {
+    "train": "bdec434899fc230a31c2881901cfc78f987a1361a399e78f9f8e370cee8fb742",
+    "dev": "27bc5af2bc791d0cf588e2d0b813178f48322522169410e6ceecdd7775367987",
+    "test": "00ad639734be868c49a061cbd54d7dcd29a2b0ad80a8be69508b1bb7fdbe2725"
+  },
+  "steps": 1465,
+  "lr": 0.0001,
+  "ramp": 0.3,
+  "max_tokens": 2048,
+  "max_rows": 64,
+  "untouched_batch": 128,
+  "arms": {
+    "twin4": {
+      "kind": "twin",
+      "site": 7,
+      "block": 4,
+      "rank": 16,
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "expected_trainable": 1081344
+    },
+    "twin8": {
+      "kind": "twin",
+      "site": 5,
+      "block": 8,
+      "rank": 8,
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "expected_trainable": 1081344
+    },
+    "loop4": {
+      "kind": "loop",
+      "site": 7,
+      "block": 4,
+      "rank": 16,
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "expected_trainable": 1081344,
+      "passes": 4
+    },
+    "loop8": {
+      "kind": "loop",
+      "site": 5,
+      "block": 8,
+      "rank": 8,
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "expected_trainable": 1081344,
+      "passes": 4
+    },
+    "all_layer": {
+      "kind": "twin",
+      "site": 0,
+      "block": 24,
+      "rank": [
+        3,
+        3,
+        2,
+        3,
+        3,
+        2,
+        3,
+        3,
+        2,
+        3,
+        3,
+        2,
+        3,
+        3,
+        2,
+        3,
+        3,
+        2,
+        3,
+        3,
+        2,
+        3,
+        3,
+        2
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "expected_trainable": 1081344
+    }
+  },
+  "benchmark": {
+    "twin8": [
+      1
+    ],
+    "loop8": [
+      4
+    ],
+    "all_layer": [
+      1
+    ]
+  },
+  "benchmark_batch": 128
+}

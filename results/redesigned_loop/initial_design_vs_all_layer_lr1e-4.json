@@ -1,0 +1,144 @@
+{
+ "primary_redesigned@3_minus_all_layer": {
+  "per_seed": [
+   1.706,
+   1.13,
+   2.303,
+   0.512,
+   1.45,
+   0.981,
+   2.026,
+   1.898
+  ],
+  "mean": 1.501,
+  "seeds_positive": 8,
+  "seeds_negative": 0,
+  "two_level": {
+   "lb": 0.574,
+   "ub": 2.427,
+   "sd": 0.371
+  },
+  "established": true
+ },
+ "validity_flags_at_3": {
+  "invalid_over_5pct": {},
+  "truncated_over_0.5pct": {},
+  "invalid": 2,
+  "truncated": 0,
+  "n": 37520
+ },
+ "accuracy": {
+  "redesigned@1": 51.039,
+  "redesigned@2": 53.1,
+  "redesigned@3": 53.38,
+  "redesigned@4": 53.278,
+  "all_layer": 51.879,
+  "twin8": 49.688,
+  "loop8@3": 51.991
+ },
+ "descriptive": {
+  "redesigned@3_minus_twin8": {
+   "per_seed": [
+    4.03,
+    3.198,
+    3.39,
+    3.795,
+    3.369,
+    3.518,
+    4.648,
+    3.582
+   ],
+   "mean": 3.691,
+   "seeds_positive": 8,
+   "seeds_negative": 0,
+   "two_level": {
+    "lb": 2.619,
+    "ub": 4.764,
+    "sd": 0.429
+   },
+   "established": true
+  },
+  "redesigned@3_minus_loop8@3": {
+   "per_seed": [
+    1.706,
+    0.576,
+    1.429,
+    1.557,
+    1.599,
+    0.768,
+    1.855,
+    1.62
+   ],
+   "mean": 1.389,
+   "seeds_positive": 8,
+   "seeds_negative": 0,
+   "two_level": {
+    "lb": 0.386,
+    "ub": 2.391,
+    "sd": 0.401
+   },
+   "established": true
+  },
+  "redesigned@3_minus_redesigned@1": {
+   "per_seed": [
+    2.26,
+    2.281,
+    2.537,
+    2.409,
+    2.196,
+    2.281,
+    2.537,
+    2.217
+   ],
+   "mean": 2.34,
+   "seeds_positive": 8,
+   "seeds_negative": 0,
+   "two_level": {
+    "lb": 1.561,
+    "ub": 3.119,
+    "sd": 0.311
+   },
+   "established": true
+  },
+  "leave_one_seed_out_vs_all_layer": [
+   [
+    0.494,
+    2.449
+   ],
+   [
+    0.579,
+    2.528
+   ],
+   [
+    0.454,
+    2.318
+   ],
+   [
+    0.724,
+    2.559
+   ],
+   [
+    0.521,
+    2.495
+   ],
+   [
+    0.604,
+    2.545
+   ],
+   [
+    0.457,
+    2.395
+   ],
+   [
+    0.469,
+    2.419
+   ]
+  ]
+ },
+ "regrade_disagreements": {
+  "package_vs_scalar_answer": 0,
+  "package_vs_independent": 0,
+  "independent_checked": 150080
+ },
+ "pins_sha": "4eab2375009f514a4365c10e1d2c21f4f7fda8b5adcb05c5d61e264662c12527"
+}

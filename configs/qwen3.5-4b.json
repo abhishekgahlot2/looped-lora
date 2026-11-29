@@ -1,0 +1,184 @@
+{
+  "name": "qwen3.5-4b",
+  "model_id": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "shapes": {
+    "num_hidden_layers": 32,
+    "hidden_size": 2560,
+    "intermediate_size": 9216,
+    "num_attention_heads": 16,
+    "num_key_value_heads": 4,
+    "head_dim": 256,
+    "linear_num_key_heads": 16,
+    "linear_num_value_heads": 32,
+    "linear_key_head_dim": 128,
+    "linear_value_head_dim": 128,
+    "full_attention_interval": 4
+  },
+  "data": {
+    "train": "bdec434899fc230a31c2881901cfc78f987a1361a399e78f9f8e370cee8fb742",
+    "dev": "27bc5af2bc791d0cf588e2d0b813178f48322522169410e6ceecdd7775367987",
+    "test": "00ad639734be868c49a061cbd54d7dcd29a2b0ad80a8be69508b1bb7fdbe2725"
+  },
+  "steps": 1465,
+  "lr": 0.0001,
+  "ramp": 0.3,
+  "max_tokens": 2048,
+  "max_rows": 64,
+  "untouched_batch": 128,
+  "arms": {
+    "twin4": {
+      "kind": "twin",
+      "site": 11,
+      "block": 4,
+      "rank": 16,
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "expected_trainable": 2686976
+    },
+    "twin8": {
+      "kind": "twin",
+      "site": 9,
+      "block": 8,
+      "rank": 8,
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "expected_trainable": 2686976
+    },
+    "loop4": {
+      "kind": "loop",
+      "site": 11,
+      "block": 4,
+      "rank": 16,
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "expected_trainable": 2686976,
+      "passes": 4
+    },
+    "loop8": {
+      "kind": "loop",
+      "site": 9,
+      "block": 8,
+      "rank": 8,
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "expected_trainable": 2686976,
+      "passes": 4
+    },
+    "all_layer": {
+      "kind": "twin",
+      "site": 0,
+      "block": 32,
+      "rank": 2,
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "expected_trainable": 2686976
+    },
+    "loop8_gate_channel": {
+      "kind": "loop",
+      "site": 9,
+      "block": 8,
+      "rank": 8,
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "expected_trainable": 2694656,
+      "gate": "channel",
+      "passes": 4
+    },
+    "loop8_gate_token": {
+      "kind": "loop",
+      "site": 9,
+      "block": 8,
+      "rank": 8,
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "expected_trainable": 2694659,
+      "gate": "token",
+      "passes": 4
+    },
+    "loop8_gate_token_ri": {
+      "kind": "loop",
+      "site": 9,
+      "block": 8,
+      "rank": 8,
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "expected_trainable": 2694659,
+      "gate": "token+ri",
+      "passes": 4
+    },
+    "all_layer_r8": {
+      "kind": "twin",
+      "site": 0,
+      "block": 32,
+      "rank": 8,
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "expected_trainable": 10747904,
+      "eval_batch": 128
+    },
+    "layerwise": {
+      "kind": "layerwise",
+      "site": 3,
+      "block": 26,
+      "rank": 8,
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "expected_trainable": 11147264,
+      "passes": 3,
+      "eval_batch": 128,
+      "depth_loss": [
+        0.3,
+        5.0,
+        0.05
+      ],
+      "curriculum": [
+        0.1,
+        0.2333,
+        0.3333
+      ]
+    }
+  },
+  "benchmark": {
+    "twin8": [
+      1
+    ],
+    "loop8": [
+      4
+    ],
+    "all_layer": [
+      1
+    ]
+  },
+  "benchmark_batch": 128
+}

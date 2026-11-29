@@ -1,0 +1,777 @@
+{
+ "task": "math",
+ "task_arg": "math",
+ "grader_version": "grade_frozen_27b_v1",
+ "grader_sha256": "c15e22bb56ec1f66e0e9a123ee677b493d995b8a6bc5162c023d8b2927ad999d",
+ "records_sha256": "be46efbcd19bd80d728e706747839edf855083e29df68581d32a1c6b17a3e47f",
+ "test_sha256": "3746495c3d59266490f28daf650bff2bccfba505af6b9013de3d48be19c228b6",
+ "n_items": 30,
+ "n_records": 120,
+ "n_truncated": 0,
+ "trunc_pct": 0.0,
+ "n_correct_records": 105,
+ "n_correct_items_sum": 26.25,
+ "accuracy": 0.875,
+ "accuracy_pct": 87.5,
+ "item_accuracy": 0.875,
+ "item_accuracy_pct": 87.5,
+ "elapsed_s": 0.0,
+ "diagnostics": {
+  "n_correct_by_fallback_only": 0,
+  "n_missing_id": 0
+ },
+ "item_bits": {
+  "aime2026-1": 1.0,
+  "aime2026-10": 1.0,
+  "aime2026-11": 1.0,
+  "aime2026-12": 1.0,
+  "aime2026-13": 1.0,
+  "aime2026-14": 1.0,
+  "aime2026-15": 0.0,
+  "aime2026-16": 1.0,
+  "aime2026-17": 1.0,
+  "aime2026-18": 1.0,
+  "aime2026-19": 1.0,
+  "aime2026-2": 0.75,
+  "aime2026-20": 1.0,
+  "aime2026-21": 1.0,
+  "aime2026-22": 0.75,
+  "aime2026-23": 0.75,
+  "aime2026-24": 1.0,
+  "aime2026-25": 1.0,
+  "aime2026-26": 1.0,
+  "aime2026-27": 1.0,
+  "aime2026-28": 1.0,
+  "aime2026-29": 0.0,
+  "aime2026-3": 1.0,
+  "aime2026-30": 0.25,
+  "aime2026-4": 1.0,
+  "aime2026-5": 1.0,
+  "aime2026-6": 1.0,
+  "aime2026-7": 1.0,
+  "aime2026-8": 1.0,
+  "aime2026-9": 0.75
+ },
+ "record_bits": [
+  {
+   "id": "aime2026-4",
+   "sample_k": 0,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-16",
+   "sample_k": 0,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-7",
+   "sample_k": 0,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-6",
+   "sample_k": 0,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-8",
+   "sample_k": 0,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-21",
+   "sample_k": 0,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-24",
+   "sample_k": 0,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-23",
+   "sample_k": 0,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-2",
+   "sample_k": 0,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-30",
+   "sample_k": 0,
+   "correct": 0,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-26",
+   "sample_k": 0,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-14",
+   "sample_k": 0,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-10",
+   "sample_k": 0,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-20",
+   "sample_k": 0,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-19",
+   "sample_k": 0,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-18",
+   "sample_k": 0,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-22",
+   "sample_k": 0,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-28",
+   "sample_k": 0,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-13",
+   "sample_k": 0,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-29",
+   "sample_k": 0,
+   "correct": 0,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-11",
+   "sample_k": 0,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-3",
+   "sample_k": 0,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-5",
+   "sample_k": 0,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-27",
+   "sample_k": 0,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-25",
+   "sample_k": 0,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-12",
+   "sample_k": 0,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-1",
+   "sample_k": 0,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-15",
+   "sample_k": 0,
+   "correct": 0,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-9",
+   "sample_k": 0,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-17",
+   "sample_k": 0,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-4",
+   "sample_k": 1,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-16",
+   "sample_k": 1,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-7",
+   "sample_k": 1,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-6",
+   "sample_k": 1,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-8",
+   "sample_k": 1,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-21",
+   "sample_k": 1,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-24",
+   "sample_k": 1,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-23",
+   "sample_k": 1,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-2",
+   "sample_k": 1,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-30",
+   "sample_k": 1,
+   "correct": 0,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-26",
+   "sample_k": 1,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-14",
+   "sample_k": 1,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-10",
+   "sample_k": 1,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-20",
+   "sample_k": 1,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-19",
+   "sample_k": 1,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-18",
+   "sample_k": 1,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-22",
+   "sample_k": 1,
+   "correct": 0,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-28",
+   "sample_k": 1,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-13",
+   "sample_k": 1,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-29",
+   "sample_k": 1,
+   "correct": 0,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-11",
+   "sample_k": 1,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-3",
+   "sample_k": 1,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-5",
+   "sample_k": 1,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-27",
+   "sample_k": 1,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-25",
+   "sample_k": 1,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-12",
+   "sample_k": 1,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-1",
+   "sample_k": 1,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-15",
+   "sample_k": 1,
+   "correct": 0,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-9",
+   "sample_k": 1,
+   "correct": 0,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-17",
+   "sample_k": 1,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-4",
+   "sample_k": 2,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-16",
+   "sample_k": 2,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-7",
+   "sample_k": 2,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-6",
+   "sample_k": 2,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-8",
+   "sample_k": 2,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-21",
+   "sample_k": 2,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-24",
+   "sample_k": 2,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-23",
+   "sample_k": 2,
+   "correct": 0,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-2",
+   "sample_k": 2,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-30",
+   "sample_k": 2,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-26",
+   "sample_k": 2,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-14",
+   "sample_k": 2,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-10",
+   "sample_k": 2,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-20",
+   "sample_k": 2,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-19",
+   "sample_k": 2,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-18",
+   "sample_k": 2,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-22",
+   "sample_k": 2,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-28",
+   "sample_k": 2,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-13",
+   "sample_k": 2,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-29",
+   "sample_k": 2,
+   "correct": 0,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-11",
+   "sample_k": 2,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-3",
+   "sample_k": 2,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-5",
+   "sample_k": 2,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-27",
+   "sample_k": 2,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-25",
+   "sample_k": 2,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-12",
+   "sample_k": 2,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-1",
+   "sample_k": 2,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-15",
+   "sample_k": 2,
+   "correct": 0,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-9",
+   "sample_k": 2,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-17",
+   "sample_k": 2,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-4",
+   "sample_k": 3,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-16",
+   "sample_k": 3,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-7",
+   "sample_k": 3,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-6",
+   "sample_k": 3,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-8",
+   "sample_k": 3,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-21",
+   "sample_k": 3,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-24",
+   "sample_k": 3,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-23",
+   "sample_k": 3,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-2",
+   "sample_k": 3,
+   "correct": 0,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-30",
+   "sample_k": 3,
+   "correct": 0,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-26",
+   "sample_k": 3,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-14",
+   "sample_k": 3,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-10",
+   "sample_k": 3,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-20",
+   "sample_k": 3,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-19",
+   "sample_k": 3,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-18",
+   "sample_k": 3,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-22",
+   "sample_k": 3,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-28",
+   "sample_k": 3,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-13",
+   "sample_k": 3,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-29",
+   "sample_k": 3,
+   "correct": 0,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-11",
+   "sample_k": 3,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-3",
+   "sample_k": 3,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-5",
+   "sample_k": 3,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-27",
+   "sample_k": 3,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-25",
+   "sample_k": 3,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-12",
+   "sample_k": 3,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-1",
+   "sample_k": 3,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-15",
+   "sample_k": 3,
+   "correct": 0,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-9",
+   "sample_k": 3,
+   "correct": 1,
+   "truncated": 0
+  },
+  {
+   "id": "aime2026-17",
+   "sample_k": 3,
+   "correct": 1,
+   "truncated": 0
+  }
+ ]
+}

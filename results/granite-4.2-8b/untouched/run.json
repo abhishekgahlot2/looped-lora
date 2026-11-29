@@ -1,0 +1,41 @@
+{
+ "experiment": "granite-4.2-8b",
+ "arm": "untouched",
+ "gsm8k_platinum": {
+  "1": {
+   "n": 1209,
+   "correct": 16,
+   "invalid": 1168,
+   "truncated": 14
+  }
+ },
+ "math500_scalar": {
+  "1": {
+   "n": 371,
+   "correct": 12,
+   "invalid": 348,
+   "truncated": 91
+  }
+ },
+ "aime2526": {
+  "1": {
+   "n": 60,
+   "correct": 0,
+   "invalid": 60,
+   "truncated": 51
+  }
+ },
+ "gpqa_diamond": {
+  "1": {
+   "n": 198,
+   "correct": 60,
+   "invalid": 19,
+   "truncated": 12
+  }
+ },
+ "no_receipt": [
+  "math500_scalar",
+  "aime2526",
+  "gpqa_diamond"
+ ]
+}

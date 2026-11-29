@@ -1,0 +1,40 @@
+{
+ "key": "rc22_08",
+ "k": 4,
+ "dev_acc_pooled": {
+  "1": 0.10116666666666667,
+  "2": 0.1445,
+  "3": 0.15333333333333332,
+  "4": 0.15566666666666668
+ },
+ "keys": [
+  "7eb4e4e26c4333cea7c757fa",
+  "fbb36518d708735bc195fade",
+  "4c90368b7504023fb8201e7a",
+  "4260b09913ee02f433fbec6a",
+  "6cfd59284f0e79f35ecd3a57",
+  "9276b935b4f61b32a197b483",
+  "01c67171d8317d8231ea0616",
+  "455999b84a7adafa60ead862",
+  "d5d9882bd6a322d347023b67",
+  "2d68ad85d7699b8ff34712b1",
+  "3a3be2f119905a1c211f65ab",
+  "606edc168584fc3acf450347"
+ ],
+ "manifest_sha256": "e73a3a2bbbca166f21875946dc4074b9d73b7fde0d8c18806cff205158d85bab",
+ "scorer_sha": "2d888c0c6d2a",
+ "files": {
+  "/results/math/rc17/7eb4e4e26c4333cea7c757fa/COMPLETE.json": "65272ee155d03576f4958e44f063537641ec20a3233d4773af9e9e2fe29b9767",
+  "/results/math/rc17/fbb36518d708735bc195fade/COMPLETE.json": "4d883349fc5b65495f6b540dbaf4eadba6b743f0d17112c6c1435660ef04b80b",
+  "/results/math/rc17/4c90368b7504023fb8201e7a/COMPLETE.json": "6724124e8e7bd7682e38a0fbb2df94edd88fea6d09e6a0b58d674dd4164dba94",
+  "/results/math/rc17/4260b09913ee02f433fbec6a/COMPLETE.json": "33a9cb4d8e3deb19ce356c1be16a1ad6525d2a7fb6cce4d1951294bc585859c2",
+  "/results/math/rc17/6cfd59284f0e79f35ecd3a57/COMPLETE.json": "35075999df9f45a140292fbc6ba130cb5564edd5282e709c1f5cea3154d727d5",
+  "/results/math/rc17/9276b935b4f61b32a197b483/COMPLETE.json": "772d14276699a6274264e939d0b016379cf7bba80518b88dc04a9be51758f98f",
+  "/results/math/rc17/01c67171d8317d8231ea0616/COMPLETE.json": "c676b08f3c7ea68a77731f75cb8a609673f4c0ae2b845f42c4f38fb1086e6ae0",
+  "/results/math/rc17/455999b84a7adafa60ead862/COMPLETE.json": "a78943ed10676195c2f0866dc0f9f6db40cf25d211f0e1c7b85badac92682fb4",
+  "/results/math/rc17/d5d9882bd6a322d347023b67/COMPLETE.json": "a1cedf00fa1eac57ce62f6f4d8f3f9138e9de9f45db69456c878c354e8d6a09b",
+  "/results/math/rc17/2d68ad85d7699b8ff34712b1/COMPLETE.json": "d36d3e6b8605d1ab3650e2c2eefd09bb1a6ea45b06c4345b46c80f2ba8e565de",
+  "/results/math/rc17/3a3be2f119905a1c211f65ab/COMPLETE.json": "f0931327d748656d44cb451552315341e5e5885cb191952f78572e03d38fe4e6",
+  "/results/math/rc17/606edc168584fc3acf450347/COMPLETE.json": "87fd2e459159484b27ae2de0336986173bfa56ed88bc24a29e1cfb19c0018384"
+ }
+}
